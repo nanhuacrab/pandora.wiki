@@ -19,15 +19,15 @@ matrix[matrixSize][dimensionSize]
  
 step = 1;
  
-for( j = dimensionSize - 1; j >= 0; j-- ) { // 时间复杂度 3
+for( j = dimensionSize - 1; j >= 0; j-- ) { // 第一层的时间复杂度为 3
  
     dimensionValues = 维度值集合[j];
      
-    for( i = 0; i < matrixSize; ) { // 时间复杂度 24
-        foreach( dimensionValue: dimensionValues ) { // 时间复杂度 0
-            for( x = 0; x < step; x++ ) { // 时间复杂度 0
+    for( i = 0; i < matrixSize; ) { // 第二层及以其下层的总体时间复杂度为 24，因为 i 在内层循环中递增
+        foreach( dimensionValue: dimensionValues ) { // 时间复杂度被统计在 第二层
+            for( x = 0; x < step; x++ ) { // 时间复杂度被统计在 第二层
                 matrix[i][j] = dimensionValue;
-                i++;
+                i++; // i 在内层循环中递增
             }
         }
     }
