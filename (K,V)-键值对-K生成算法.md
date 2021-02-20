@@ -19,13 +19,13 @@ matrix[matrixSize][dimensionSize]
  
 step = 1;
  
-for( j = dimensionSize - 1; j >= 0; j-- ) {
+for( j = dimensionSize - 1; j >= 0; j-- ) { // 时间复杂度 3
  
     dimensionValues = 维度值集合[j];
      
-    for( i = 0; i < matrixSize; ) {
-        foreach( dimensionValue: dimensionValues ) {
-            for( x = 0; x < step; x++ ) {
+    for( i = 0; i < matrixSize; ) { // 时间复杂度 24
+        foreach( dimensionValue: dimensionValues ) { // 时间复杂度 0
+            for( x = 0; x < step; x++ ) { // 时间复杂度 0
                 matrix[i][j] = dimensionValue;
                 i++;
             }
