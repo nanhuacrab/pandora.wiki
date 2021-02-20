@@ -18,7 +18,8 @@ dimensionSize = 3
 matrix[matrixSize][dimensionSize]
  
 step = 1;
- 
+
+// 时间复杂度 3 × 24
 for( j = dimensionSize - 1; j >= 0; j-- ) { // 第一层的时间复杂度为 3
  
     dimensionValues = 维度值集合[j];
