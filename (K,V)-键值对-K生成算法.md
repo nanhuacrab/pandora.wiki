@@ -7,7 +7,7 @@
 
 伪代码
 ```
-维度值集合 = [
+维度值 = [
     [A1,A2],
     [B1,B2,B3],
     [C1,C2,C3,C4]
@@ -22,7 +22,7 @@ step = 1;
 // 时间复杂度 3 × 24
 for( j = dimensionSize - 1; j >= 0; j-- ) { // 第一层的时间复杂度为 3
  
-    dimensionValues = 维度值集合[j];
+    dimensionValues = 维度值[j];
      
     for( i = 0; i < matrixSize; ) { // 第二层及以其下层的总体时间复杂度为 24，因为 i 在内层循环中递增
         foreach( dimensionValue: dimensionValues ) { // 时间复杂度被统计在 第二层
