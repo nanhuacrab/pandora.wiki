@@ -35,7 +35,7 @@ for( j = dimensionSize - 1; j >= 0; j-- ) { // 第一层的时间复杂度为 3
     step *= dimensionValues.length
 }
 ```
-- j = 2，step = 1，dimensionValues = [C1,C2,C3,C4]，dimensionValues.length = 4
+- j = 2，step = 1，dimensionValues = [C1,C2,C3,C4]，dimensionValues.length = 4，第二层的总体时间复杂度 = 第二层时间复杂度 8 × 第三层时间复杂度 3 × 第四层时间复杂度 1 = 24
 
 ||A|B|C|
 | ---- | ---- | ---- | ---- |
