@@ -179,7 +179,241 @@ GET /pandora/_doc/_search
 ```
 
 ## 杭州|滴滴|经济型
+```
+GET /pandora/_doc/_search
+{
+  "explain": true, 
+  "query": {
+    "bool": {
+      "must": [
+        {
+          "bool": {
+            "should": [
+              {
+                "term": {
+                  "city": {
+                    "value": "杭州",
+                    "boost": 1
+                  }
+                }
+              },
+              {
+                "term": {
+                  "city": {
+                    "value": "",
+                    "boost": 0
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "bool": {
+            "should": [
+              {
+                "term": {
+                  "vendor": {
+                    "value": "滴滴",
+                    "boost": 1
+                  }
+                }
+              },
+              {
+                "term": {
+                  "vendor": {
+                    "value": "",
+                    "boost": 0
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "bool": {
+            "should": [
+              {
+                "term": {
+                  "vehicle": {
+                    "value": "经济型",
+                    "boost": 1
+                  }
+                }
+              },
+              {
+                "term": {
+                  "vehicle": {
+                    "value": "",
+                    "boost": 0
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
+```
 
 ## 上海|滴滴|商务型
+```
+GET /pandora/_doc/_search
+{
+  "explain": true, 
+  "query": {
+    "bool": {
+      "must": [
+        {
+          "bool": {
+            "should": [
+              {
+                "term": {
+                  "city": {
+                    "value": "上海",
+                    "boost": 1
+                  }
+                }
+              },
+              {
+                "term": {
+                  "city": {
+                    "value": "",
+                    "boost": 0
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "bool": {
+            "should": [
+              {
+                "term": {
+                  "vendor": {
+                    "value": "滴滴",
+                    "boost": 1
+                  }
+                }
+              },
+              {
+                "term": {
+                  "vendor": {
+                    "value": "",
+                    "boost": 0
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "bool": {
+            "should": [
+              {
+                "term": {
+                  "vehicle": {
+                    "value": "商务型",
+                    "boost": 1
+                  }
+                }
+              },
+              {
+                "term": {
+                  "vehicle": {
+                    "value": "",
+                    "boost": 0
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
+```
 
 ## 北京|滴滴|商务型
+```
+GET /pandora/_doc/_search
+{
+  "explain": true, 
+  "query": {
+    "bool": {
+      "must": [
+        {
+          "bool": {
+            "should": [
+              {
+                "term": {
+                  "city": {
+                    "value": "北京",
+                    "boost": 1
+                  }
+                }
+              },
+              {
+                "term": {
+                  "city": {
+                    "value": "",
+                    "boost": 0
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "bool": {
+            "should": [
+              {
+                "term": {
+                  "vendor": {
+                    "value": "滴滴",
+                    "boost": 1
+                  }
+                }
+              },
+              {
+                "term": {
+                  "vendor": {
+                    "value": "",
+                    "boost": 0
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "bool": {
+            "should": [
+              {
+                "term": {
+                  "vehicle": {
+                    "value": "商务型",
+                    "boost": 1
+                  }
+                }
+              },
+              {
+                "term": {
+                  "vehicle": {
+                    "value": "",
+                    "boost": 0
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
+```
